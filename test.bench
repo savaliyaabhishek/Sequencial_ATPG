@@ -1,0 +1,16 @@
+
+INPUT(A)
+INPUT(B)
+
+OUTPUT(Z)
+
+G3 = DFF(B)
+G4 = DFF(G2)
+G6 = DFF(G5)
+
+G1 = NOT(A)
+
+G2 = OR(G3, A)
+Z = OR(G1, G4, G6)
+
+G5 = NAND(G4, G3)

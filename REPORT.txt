@@ -1,0 +1,27 @@
+EE677 Assignment 2: Sequential ATPG
+-------------------------------------------------
+Savaliya Abhishek (21D070065)
+Bhavik Yadav (21D070090)
+Simran Singh (21D070073)
+Gawali Mukta (21D070028)
+-------------------------------------------------
+
+--> This Zip folder contains two .py files and one test file
+      (i) circuit_unroll.py : unrolls test.bench circuit and stores unrolled circuit in unrolled_circuit.bench
+      (ii) Sequencial_ATPG_using_PODEM.py:  Uses PODEM algorithm on unrolled_circuit.bench and gives test input vector along with expected output vector
+
+--> Directions to run
+     (i) store your testbench as test.bench file in this folder (testbench must be in ISCAS89 format)
+     (ii) run circuit_unroll.py to generate unrolled_circuit.bench
+     (iii) run Sequencial_ATPG_using_PODEM.py
+        -- it will ask you for fault location and type of fault, type them and it will give you test vectors
+      
+     NOTE: we have already provided a test.bench circuit and corresponding unrolled_circuit.bench file for reference
+                  you can directly run Sequencial_ATPG_using_PODEM.py over it (no need to do steps (i) and (ii) for this)
+
+--> Declaration
+      (i) For PODEM, we referred to this github repo: https://github.com/mrinaljoshi/atpg-podem
+        -- this repo contains prelimanary PODEM (with lot of bugs and it only works for NAND and AND gates) for combinational ATPG
+        -- we understood logic of PODEM from it and developed PODEM for sequential ATPG (our code can handle all types of gates)
+      (ii) Generative AI tools like chatGPT were used only for writing certain functions 
+       -- mostly we used it for functions converting bench files from one format to another
